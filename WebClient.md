@@ -14,11 +14,17 @@ All the functionality is inside the navigation bar
 
 ![List users](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/listar_1.png)
 
+
+![list users](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/listUsers.png)
+
 ***
 
 ###List interests
 
 ![List interests](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/listar_2.png)
+
+
+![list interests](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/listInterests.png)
 
 ***
 
@@ -44,6 +50,10 @@ All the functionality is inside the navigation bar
 ###Update profile photo
 
 ![Update photo](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/actualizar_1.png)
+
+
+![update](https://raw.githubusercontent.com/seguijoaquin/taller2-sharedserver/master/doc/imgs/updatePhoto.png)
+
 
 ***
 
